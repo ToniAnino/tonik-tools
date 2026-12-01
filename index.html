@@ -53,6 +53,12 @@
   .gallery img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
   .gallery figcaption { font-size: 14px; color: var(--muted); padding: 8px 12px; }
 
+  .videos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 22px; }
+  .videos figure { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .videos .main-video { grid-column: 1 / -1; }
+  .videos iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; }
+  .videos figcaption { font-size: 14px; color: var(--muted); padding: 8px 12px; }
+
   .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 22px; }
   .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 22px; }
   .card p { color: var(--muted); margin: 0; }
@@ -62,7 +68,7 @@
   footer { padding: 26px 0 40px; color: var(--muted); font-size: 14px; }
 
   @media (max-width: 820px) {
-    .product, .cards, .contact { grid-template-columns: 1fr; }
+    .product, .cards, .contact, .videos { grid-template-columns: 1fr; }
     .gallery { grid-template-columns: repeat(2, 1fr); }
     nav a { margin-left: 14px; }
   }
@@ -80,6 +86,7 @@
     <a class="brand" href="#">TONIK<span>TOOLS</span></a>
     <nav>
       <a href="#products">Products</a>
+      <a href="#videos">Videos</a>
       <a href="#roadmap">Roadmap</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -129,6 +136,21 @@
   </div>
 </section>
 
+<section id="videos">
+  <div class="wrap">
+    <h2>Videos</h2>
+    <p class="lead">A quick overview and four step-by-step tutorials. More on the
+    <a href="https://www.youtube.com/@TonikTools">Tonik Tools YouTube channel</a>.</p>
+    <div class="videos">
+      <figure class="main-video"><iframe src="https://www.youtube-nocookie.com/embed/SFWPGNCXjFI" title="Road Sign Generator — overview" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>Overview</figcaption></figure>
+      <figure><iframe src="https://www.youtube-nocookie.com/embed/9MMsN06_QDw" title="Tutorial 1: Road signs" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>Tutorial 1 — Road signs</figcaption></figure>
+      <figure><iframe src="https://www.youtube-nocookie.com/embed/6kGjmLt1qJM" title="Tutorial 2: Direction panels and gantries" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>Tutorial 2 — Direction panels and gantries</figcaption></figure>
+      <figure><iframe src="https://www.youtube-nocookie.com/embed/VltlBYnaQJg" title="Tutorial 3: Traffic lights" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>Tutorial 3 — Traffic lights</figcaption></figure>
+      <figure><iframe src="https://www.youtube-nocookie.com/embed/3h3U9d6RN2A" title="Tutorial 4: Road markings" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>Tutorial 4 — Road markings</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <section id="roadmap">
   <div class="wrap">
     <h2>In development</h2>
@@ -160,7 +182,7 @@
       </div>
       <div class="card">
         <h3>Asset Store</h3>
-        <p><a href="https://assetstore.unity.com/packages/slug/437850">Road Sign Generator</a> — documentation is included in the package (PDF and Markdown).</p>
+        <p><a href="https://assetstore.unity.com/packages/slug/437850">Road Sign Generator</a> — documentation is included in the package (PDF and Markdown). Video tutorials on <a href="https://www.youtube.com/@TonikTools">YouTube</a>.</p>
       </div>
     </div>
   </div>
